@@ -1,0 +1,57 @@
+name: Meta Auto-Publish Stories (Instagram & Facebook)
+
+on:
+  schedule:
+    - cron: '2 12 * * *'
+    - cron: '33 12 * * *'
+    - cron: '2 15 * * *'
+    - cron: '33 15 * * *'
+    - cron: '2 18 * * *'
+    - cron: '33 18 * * *'
+    - cron: '2 21 * * *'
+    - cron: '33 21 * * *'
+    - cron: '2 0 * * *'
+    - cron: '33 0 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: meta-autopublish-queue
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish-due-stories:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Meta Stories Queue Publisher
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+        run: node scripts/publish_meta_queue.mjs
+
+      - name: Commit updated queue status
+        run: |
+          if [ -n "$(git status --porcelain queue/)" ]; then
+            git config user.name "Stories Auto-Publisher"
+            git config user.email "actions@github.com"
+            git add queue/
+            git commit -m "chore(queue): update published stories status [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main || true
+              if git push; then
+                break
+              fi
+              sleep 3
+            done
+          fi
