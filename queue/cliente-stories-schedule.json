@@ -1,0 +1,38 @@
+{
+  "clientId": "cliente-stories",
+  "updatedAt": "2026-12-21T19:17:13.908Z",
+  "items": [
+    {
+      "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote Inicial::2026-12-22_09h_teeste",
+      "folderName": "2026-12-22_09h_teeste",
+      "title": "22/12/2026 · teeste",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-21T16:28:00-03:00",
+      "scheduledUnix": 1797881280,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote-inicial/2026-12-22_09h_teeste/01_barrigueiras-1_d6c36f8.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-21T19:17:13.839Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote Inicial::2026-12-22_09h_teeste",
+      "folderName": "2026-12-22_09h_teeste",
+      "title": "22/12/2026 · teeste",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-21T16:28:00-03:00",
+      "scheduledUnix": 1797881280,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote-inicial/2026-12-22_09h_teeste/01_barrigueiras-1_d6c36f8.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-21T19:17:13.840Z"
+    }
+  ]
+}
