@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-21T19:17:13.908Z",
+  "updatedAt": "2026-12-21T19:25:41.417Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -15,8 +15,10 @@
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote-inicial/2026-12-22_09h_teeste/01_barrigueiras-1_d6c36f8.jpg"
       ],
       "status": "pending",
-      "attempts": 0,
-      "createdAt": "2026-12-21T19:17:13.839Z"
+      "attempts": 1,
+      "createdAt": "2026-12-21T19:17:13.839Z",
+      "lastError": "A mídia não está pronta para ser publicada. Aguarde um momento.",
+      "updatedAt": "2026-12-21T19:25:32.001Z"
     },
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__fb_story",
@@ -30,9 +32,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote-inicial/2026-12-22_09h_teeste/01_barrigueiras-1_d6c36f8.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-21T19:17:13.840Z"
+      "createdAt": "2026-12-21T19:17:13.840Z",
+      "metaId": "1833937411154936",
+      "metaIds": [
+        "1833937411154936"
+      ],
+      "publishedAt": "2026-12-21T19:25:39.916Z",
+      "lastError": null,
+      "updatedAt": "2026-12-21T19:25:39.916Z"
     }
   ]
 }
