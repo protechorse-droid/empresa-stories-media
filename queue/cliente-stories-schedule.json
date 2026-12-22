@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:19:26.483Z",
+  "updatedAt": "2026-12-22T13:19:33.674Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -4655,6 +4655,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:19:26.431Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-11_18h10_boleteira_boots_horse__1799701800__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-11_18h10_Boleteira_Boots_Horse",
+      "folderName": "2027-01-11_18h10_Boleteira_Boots_Horse",
+      "title": "11/01/2027 · Boleteira Boots Horse",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-11T18:10:00-03:00",
+      "scheduledUnix": 1799701800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-11_18h10_boleteira_boots_horse/01_boleteira_boots_horse_76f1aa5.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:19:33.541Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-11_18h10_boleteira_boots_horse__1799701800__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-11_18h10_Boleteira_Boots_Horse",
+      "folderName": "2027-01-11_18h10_Boleteira_Boots_Horse",
+      "title": "11/01/2027 · Boleteira Boots Horse",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-11T18:10:00-03:00",
+      "scheduledUnix": 1799701800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-11_18h10_boleteira_boots_horse/01_boleteira_boots_horse_76f1aa5.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:19:33.541Z"
     }
   ]
 }
