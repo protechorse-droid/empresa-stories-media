@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:21:01.019Z",
+  "updatedAt": "2026-12-22T13:21:07.658Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -5103,6 +5103,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:21:00.922Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-14_09h00_cabos_de_gamarra_bootshorse__1799928000__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-14_09h00_Cabos_de_Gamarra_BootsHorse",
+      "folderName": "2027-01-14_09h00_Cabos_de_Gamarra_BootsHorse",
+      "title": "14/01/2027 · Cabos de Gamarra BootsHorse",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-14T09:00:00-03:00",
+      "scheduledUnix": 1799928000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-14_09h00_cabos_de_gamarra_bootshorse/01_cabos_de_gamarra_bootshorse_0a67843.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:21:07.606Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-14_09h00_cabos_de_gamarra_bootshorse__1799928000__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-14_09h00_Cabos_de_Gamarra_BootsHorse",
+      "folderName": "2027-01-14_09h00_Cabos_de_Gamarra_BootsHorse",
+      "title": "14/01/2027 · Cabos de Gamarra BootsHorse",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-14T09:00:00-03:00",
+      "scheduledUnix": 1799928000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-14_09h00_cabos_de_gamarra_bootshorse/01_cabos_de_gamarra_bootshorse_0a67843.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:21:07.606Z"
     }
   ]
 }
