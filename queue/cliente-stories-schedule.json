@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:18:40.950Z",
+  "updatedAt": "2026-12-22T13:18:46.798Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -4431,6 +4431,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:18:40.862Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-10_18h10_barrigueiras__1799615400__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-10_18h10_barrigueiras",
+      "folderName": "2027-01-10_18h10_barrigueiras",
+      "title": "10/01/2027 · barrigueiras",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-10T18:10:00-03:00",
+      "scheduledUnix": 1799615400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-10_18h10_barrigueiras/01_barrigueiras_10038f9.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:18:46.701Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-10_18h10_barrigueiras__1799615400__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-10_18h10_barrigueiras",
+      "folderName": "2027-01-10_18h10_barrigueiras",
+      "title": "10/01/2027 · barrigueiras",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-10T18:10:00-03:00",
+      "scheduledUnix": 1799615400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-10_18h10_barrigueiras/01_barrigueiras_10038f9.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:18:46.701Z"
     }
   ]
 }
