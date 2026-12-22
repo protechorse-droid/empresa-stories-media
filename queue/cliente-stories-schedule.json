@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:11:00.566Z",
+  "updatedAt": "2026-12-22T13:11:06.077Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -2063,6 +2063,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:11:00.498Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-31_18h00_ligas_descanso_protec_horse__1798750800__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-31_18h00_Ligas_Descanso_Protec_Horse",
+      "folderName": "2026-12-31_18h00_Ligas_Descanso_Protec_Horse",
+      "title": "31/12/2026 · Ligas Descanso Protec Horse",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-31T18:00:00-03:00",
+      "scheduledUnix": 1798750800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-31_18h00_ligas_descanso_protec_horse/01_ligas_descanso_protec_horse_a483d47.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:11:05.986Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-31_18h00_ligas_descanso_protec_horse__1798750800__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-31_18h00_Ligas_Descanso_Protec_Horse",
+      "folderName": "2026-12-31_18h00_Ligas_Descanso_Protec_Horse",
+      "title": "31/12/2026 · Ligas Descanso Protec Horse",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-31T18:00:00-03:00",
+      "scheduledUnix": 1798750800,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-31_18h00_ligas_descanso_protec_horse/01_ligas_descanso_protec_horse_a483d47.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:11:05.986Z"
     }
   ]
 }
