@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:10:25.078Z",
+  "updatedAt": "2026-12-22T13:10:31.856Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -1871,6 +1871,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:10:25.032Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-30_18h05_boleteira_boots_horse_001__1798664700__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-30_18h05_Boleteira_Boots_Horse_001",
+      "folderName": "2026-12-30_18h05_Boleteira_Boots_Horse_001",
+      "title": "30/12/2026 · Boleteira Boots Horse 001",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-30T18:05:00-03:00",
+      "scheduledUnix": 1798664700,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_18h05_boleteira_boots_horse_001/01_boleteira_boots_horse_001_ff009b1.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:10:31.800Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-30_18h05_boleteira_boots_horse_001__1798664700__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-30_18h05_Boleteira_Boots_Horse_001",
+      "folderName": "2026-12-30_18h05_Boleteira_Boots_Horse_001",
+      "title": "30/12/2026 · Boleteira Boots Horse 001",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-30T18:05:00-03:00",
+      "scheduledUnix": 1798664700,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_18h05_boleteira_boots_horse_001/01_boleteira_boots_horse_001_ff009b1.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:10:31.800Z"
     }
   ]
 }
