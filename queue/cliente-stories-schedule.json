@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:10:13.315Z",
+  "updatedAt": "2026-12-22T13:10:18.782Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -1807,6 +1807,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:10:13.254Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego__1798643400__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-30_12h10_Mascara_anti_mosquito_boots_horse_com_pelego",
+      "folderName": "2026-12-30_12h10_Mascara_anti_mosquito_boots_horse_com_pelego",
+      "title": "30/12/2026 · Mascara anti mosquito boots horse com pelego",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-30T12:10:00-03:00",
+      "scheduledUnix": 1798643400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego/01_mascara_anti_mosquito_boots_horse_com_pelego_5967a53.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:10:18.723Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego__1798643400__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-30_12h10_Mascara_anti_mosquito_boots_horse_com_pelego",
+      "folderName": "2026-12-30_12h10_Mascara_anti_mosquito_boots_horse_com_pelego",
+      "title": "30/12/2026 · Mascara anti mosquito boots horse com pelego",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-30T12:10:00-03:00",
+      "scheduledUnix": 1798643400,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego/01_mascara_anti_mosquito_boots_horse_com_pelego_5967a53.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:10:18.723Z"
     }
   ]
 }
