@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:08:15.558Z",
+  "updatedAt": "2026-12-22T13:08:21.682Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -1167,6 +1167,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:08:15.496Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-27_18h05_boleteira_boots_horse_001__1798405500__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-27_18h05_Boleteira_Boots_Horse_001",
+      "folderName": "2026-12-27_18h05_Boleteira_Boots_Horse_001",
+      "title": "27/12/2026 · Boleteira Boots Horse 001",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-27T18:05:00-03:00",
+      "scheduledUnix": 1798405500,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-27_18h05_boleteira_boots_horse_001/01_boleteira_boots_horse_001_5512ab3.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:08:21.616Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-27_18h05_boleteira_boots_horse_001__1798405500__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-27_18h05_Boleteira_Boots_Horse_001",
+      "folderName": "2026-12-27_18h05_Boleteira_Boots_Horse_001",
+      "title": "27/12/2026 · Boleteira Boots Horse 001",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-27T18:05:00-03:00",
+      "scheduledUnix": 1798405500,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-27_18h05_boleteira_boots_horse_001/01_boleteira_boots_horse_001_5512ab3.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:08:21.616Z"
     }
   ]
 }
