@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:22:00.319Z",
+  "updatedAt": "2026-12-22T13:22:06.433Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -5391,6 +5391,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:22:00.263Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-15_09h10_calca_cinch__1800015000__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-15_09h10_Calca_Cinch",
+      "folderName": "2027-01-15_09h10_Calca_Cinch",
+      "title": "15/01/2027 · Calca Cinch",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-15T09:10:00-03:00",
+      "scheduledUnix": 1800015000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-15_09h10_calca_cinch/01_calca_cinch_5f8c159.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:22:06.360Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-15_09h10_calca_cinch__1800015000__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-15_09h10_Calca_Cinch",
+      "folderName": "2027-01-15_09h10_Calca_Cinch",
+      "title": "15/01/2027 · Calca Cinch",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-15T09:10:00-03:00",
+      "scheduledUnix": 1800015000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-15_09h10_calca_cinch/01_calca_cinch_5f8c159.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:22:06.360Z"
     }
   ]
 }
