@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:15:03.822Z",
+  "updatedAt": "2026-12-22T13:15:09.636Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -3311,6 +3311,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:15:03.684Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-06_09h05_caneleira_legacy_classic__1799237100__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-06_09h05_Caneleira_Legacy_CLassic",
+      "folderName": "2027-01-06_09h05_Caneleira_Legacy_CLassic",
+      "title": "06/01/2027 · Caneleira Legacy CLassic",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-06T09:05:00-03:00",
+      "scheduledUnix": 1799237100,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-06_09h05_caneleira_legacy_classic/01_caneleira_legacy_classic_80f1394.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:15:09.572Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-06_09h05_caneleira_legacy_classic__1799237100__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-06_09h05_Caneleira_Legacy_CLassic",
+      "folderName": "2027-01-06_09h05_Caneleira_Legacy_CLassic",
+      "title": "06/01/2027 · Caneleira Legacy CLassic",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-06T09:05:00-03:00",
+      "scheduledUnix": 1799237100,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-06_09h05_caneleira_legacy_classic/01_caneleira_legacy_classic_80f1394.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:15:09.572Z"
     }
   ]
 }
