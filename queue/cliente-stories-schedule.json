@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:23:31.438Z",
+  "updatedAt": "2026-12-22T13:23:37.187Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -5871,6 +5871,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:23:31.374Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-17_12h00_boleteira_boots_horse_001__1800198000__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-17_12h00_Boleteira_Boots_Horse_001",
+      "folderName": "2027-01-17_12h00_Boleteira_Boots_Horse_001",
+      "title": "17/01/2027 · Boleteira Boots Horse 001",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-17T12:00:00-03:00",
+      "scheduledUnix": 1800198000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-17_12h00_boleteira_boots_horse_001/01_boleteira_boots_horse_001_da54c08.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:23:37.135Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-17_12h00_boleteira_boots_horse_001__1800198000__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-17_12h00_Boleteira_Boots_Horse_001",
+      "folderName": "2027-01-17_12h00_Boleteira_Boots_Horse_001",
+      "title": "17/01/2027 · Boleteira Boots Horse 001",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-17T12:00:00-03:00",
+      "scheduledUnix": 1800198000,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-17_12h00_boleteira_boots_horse_001/01_boleteira_boots_horse_001_da54c08.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:23:37.135Z"
     }
   ]
 }
