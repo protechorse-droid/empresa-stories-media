@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:05:41.523Z",
+  "updatedAt": "2026-12-22T13:05:47.112Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -335,6 +335,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:05:41.423Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-24_09h05_manta_proflexslim_bootshorse__1798113900__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-24_09h05_Manta_ProFlexSlim_BootsHorse",
+      "folderName": "2026-12-24_09h05_Manta_ProFlexSlim_BootsHorse",
+      "title": "24/12/2026 · Manta ProFlexSlim BootsHorse",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-24T09:05:00-03:00",
+      "scheduledUnix": 1798113900,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-24_09h05_manta_proflexslim_bootshorse/01_manta_proflexslim_bootshorse_fb42b79.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:05:47.070Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-24_09h05_manta_proflexslim_bootshorse__1798113900__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-24_09h05_Manta_ProFlexSlim_BootsHorse",
+      "folderName": "2026-12-24_09h05_Manta_ProFlexSlim_BootsHorse",
+      "title": "24/12/2026 · Manta ProFlexSlim BootsHorse",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-24T09:05:00-03:00",
+      "scheduledUnix": 1798113900,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-24_09h05_manta_proflexslim_bootshorse/01_manta_proflexslim_bootshorse_fb42b79.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:05:47.070Z"
     }
   ]
 }
