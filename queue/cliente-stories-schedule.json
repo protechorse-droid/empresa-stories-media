@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:17:07.680Z",
+  "updatedAt": "2026-12-22T13:17:13.169Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -3951,6 +3951,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:17:07.621Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-08_18h05_ligas_allaround__1799442300__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-08_18h05_Ligas_AllAround",
+      "folderName": "2027-01-08_18h05_Ligas_AllAround",
+      "title": "08/01/2027 · Ligas AllAround",
+      "channel": "ig_story",
+      "scheduledAt": "2027-01-08T18:05:00-03:00",
+      "scheduledUnix": 1799442300,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-08_18h05_ligas_allaround/01_ligas_allaround_2464680.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:17:13.099Z"
+    },
+    {
+      "id": "cliente-stories__2027-01-08_18h05_ligas_allaround__1799442300__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2027-01-08_18h05_Ligas_AllAround",
+      "folderName": "2027-01-08_18h05_Ligas_AllAround",
+      "title": "08/01/2027 · Ligas AllAround",
+      "channel": "fb_story",
+      "scheduledAt": "2027-01-08T18:05:00-03:00",
+      "scheduledUnix": 1799442300,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2027-01-08_18h05_ligas_allaround/01_ligas_allaround_2464680.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:17:13.099Z"
     }
   ]
 }
