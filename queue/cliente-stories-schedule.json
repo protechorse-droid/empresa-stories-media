@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:09:25.893Z",
+  "updatedAt": "2026-12-22T13:09:32.159Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -1551,6 +1551,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:09:25.833Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-29_12h05_manta_professional__1798556700__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-29_12h05_Manta_Professional",
+      "folderName": "2026-12-29_12h05_Manta_Professional",
+      "title": "29/12/2026 · Manta Professional",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-29T12:05:00-03:00",
+      "scheduledUnix": 1798556700,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-29_12h05_manta_professional/01_manta_professional_0a17fcf.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:09:32.093Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-29_12h05_manta_professional__1798556700__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-29_12h05_Manta_Professional",
+      "folderName": "2026-12-29_12h05_Manta_Professional",
+      "title": "29/12/2026 · Manta Professional",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-29T12:05:00-03:00",
+      "scheduledUnix": 1798556700,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-29_12h05_manta_professional/01_manta_professional_0a17fcf.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:09:32.093Z"
     }
   ]
 }
