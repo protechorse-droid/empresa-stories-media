@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-22T13:07:01.811Z",
+  "updatedAt": "2026-12-22T13:07:07.593Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -783,6 +783,38 @@
       "status": "pending",
       "attempts": 0,
       "createdAt": "2026-12-22T13:07:01.750Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-26_09h05_boleteira_boots_horse_002__1798286700__ig_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-26_09h05_Boleteira_Boots_Horse_002",
+      "folderName": "2026-12-26_09h05_Boleteira_Boots_Horse_002",
+      "title": "26/12/2026 · Boleteira Boots Horse 002",
+      "channel": "ig_story",
+      "scheduledAt": "2026-12-26T09:05:00-03:00",
+      "scheduledUnix": 1798286700,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-26_09h05_boleteira_boots_horse_002/01_boleteira_boots_horse_002_599a7c0.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:07:07.484Z"
+    },
+    {
+      "id": "cliente-stories__2026-12-26_09h05_boleteira_boots_horse_002__1798286700__fb_story",
+      "clientId": "cliente-stories",
+      "evalKey": "cliente-stories::Campanha_Stories::Lote_28_Dias_01::2026-12-26_09h05_Boleteira_Boots_Horse_002",
+      "folderName": "2026-12-26_09h05_Boleteira_Boots_Horse_002",
+      "title": "26/12/2026 · Boleteira Boots Horse 002",
+      "channel": "fb_story",
+      "scheduledAt": "2026-12-26T09:05:00-03:00",
+      "scheduledUnix": 1798286700,
+      "imageUrls": [
+        "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-26_09h05_boleteira_boots_horse_002/01_boleteira_boots_horse_002_599a7c0.jpg"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:07:07.484Z"
     }
   ]
 }
