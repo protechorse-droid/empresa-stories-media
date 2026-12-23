@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-23T12:10:57.537Z",
+  "updatedAt": "2026-12-23T15:01:00.146Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -198,9 +198,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-23_12h00_manta_proflexslim_bootshorse/01_manta_proflexslim_bootshorse_9399172.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:05:14.924Z"
+      "createdAt": "2026-12-22T13:05:14.924Z",
+      "metaId": "18044538512850732",
+      "metaIds": [
+        "18044538512850732"
+      ],
+      "publishedAt": "2026-12-23T15:00:51.186Z",
+      "lastError": null,
+      "updatedAt": "2026-12-23T15:00:51.186Z"
     },
     {
       "id": "cliente-stories__2026-12-23_12h00_manta_proflexslim_bootshorse__1798038000__fb_story",
@@ -214,9 +221,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-23_12h00_manta_proflexslim_bootshorse/01_manta_proflexslim_bootshorse_9399172.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:05:14.924Z"
+      "createdAt": "2026-12-22T13:05:14.924Z",
+      "metaId": "1033895149205186",
+      "metaIds": [
+        "1033895149205186"
+      ],
+      "publishedAt": "2026-12-23T15:00:58.645Z",
+      "lastError": null,
+      "updatedAt": "2026-12-23T15:00:58.645Z"
     },
     {
       "id": "cliente-stories__2026-12-23_12h05_sela_protec_horse__1798038300__ig_story",
