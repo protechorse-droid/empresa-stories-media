@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-24T12:05:56.017Z",
+  "updatedAt": "2026-12-24T15:01:05.496Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -520,9 +520,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-24_12h00_sela_protec_horse/01_sela_protec_horse_0d6ab79.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:05:53.134Z"
+      "createdAt": "2026-12-22T13:05:53.134Z",
+      "metaId": "18114305501574241",
+      "metaIds": [
+        "18114305501574241"
+      ],
+      "publishedAt": "2026-12-24T15:00:55.691Z",
+      "lastError": null,
+      "updatedAt": "2026-12-24T15:00:55.691Z"
     },
     {
       "id": "cliente-stories__2026-12-24_12h00_sela_protec_horse__1798124400__fb_story",
@@ -536,9 +543,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-24_12h00_sela_protec_horse/01_sela_protec_horse_0d6ab79.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:05:53.134Z"
+      "createdAt": "2026-12-22T13:05:53.134Z",
+      "metaId": "1100522673057659",
+      "metaIds": [
+        "1100522673057659"
+      ],
+      "publishedAt": "2026-12-24T15:01:03.994Z",
+      "lastError": null,
+      "updatedAt": "2026-12-24T15:01:03.994Z"
     },
     {
       "id": "cliente-stories__2026-12-24_12h05_mascara_anti_mosquito_boots_horse_com_pelego__1798124700__ig_story",
