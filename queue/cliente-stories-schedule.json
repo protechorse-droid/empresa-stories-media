@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-25T12:06:05.957Z",
+  "updatedAt": "2026-12-25T15:00:56.401Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -842,9 +842,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-25_12h00_ligas_allaround/01_ligas_allaround_3c37797.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:06:33.197Z"
+      "createdAt": "2026-12-22T13:06:33.197Z",
+      "metaId": "18146399125718076",
+      "metaIds": [
+        "18146399125718076"
+      ],
+      "publishedAt": "2026-12-25T15:00:47.727Z",
+      "lastError": null,
+      "updatedAt": "2026-12-25T15:00:47.727Z"
     },
     {
       "id": "cliente-stories__2026-12-25_12h00_ligas_allaround__1798210800__fb_story",
@@ -858,9 +865,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-25_12h00_ligas_allaround/01_ligas_allaround_3c37797.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:06:33.197Z"
+      "createdAt": "2026-12-22T13:06:33.197Z",
+      "metaId": "1172417172429081",
+      "metaIds": [
+        "1172417172429081"
+      ],
+      "publishedAt": "2026-12-25T15:00:54.901Z",
+      "lastError": null,
+      "updatedAt": "2026-12-25T15:00:54.901Z"
     },
     {
       "id": "cliente-stories__2026-12-25_12h05_sela_protec_horse__1798211100__ig_story",
