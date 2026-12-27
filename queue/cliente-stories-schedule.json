@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-27T12:06:12.504Z",
+  "updatedAt": "2026-12-27T12:11:00.793Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -1463,11 +1463,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-27_09h05_sela_protec_horse/01_sela_protec_horse_5b70192.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 1,
       "createdAt": "2026-12-22T13:07:50.533Z",
-      "lastError": "Verifique se seu post da Página inclui uma imagem que pode ser usada em um anúncio.",
-      "updatedAt": "2026-12-27T12:06:12.503Z"
+      "lastError": null,
+      "updatedAt": "2026-12-27T12:10:43.429Z",
+      "metaId": "1852798179861957",
+      "metaIds": [
+        "1852798179861957"
+      ],
+      "publishedAt": "2026-12-27T12:10:43.428Z"
     },
     {
       "id": "cliente-stories__2026-12-27_09h10_manta_proflexslim_bootshorse__1798373400__ig_story",
@@ -1481,9 +1486,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-27_09h10_manta_proflexslim_bootshorse/01_manta_proflexslim_bootshorse_43eb96d.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:07:57.995Z"
+      "createdAt": "2026-12-22T13:07:57.995Z",
+      "metaId": "17916212223304331",
+      "metaIds": [
+        "17916212223304331"
+      ],
+      "publishedAt": "2026-12-27T12:10:52.794Z",
+      "lastError": null,
+      "updatedAt": "2026-12-27T12:10:52.794Z"
     },
     {
       "id": "cliente-stories__2026-12-27_09h10_manta_proflexslim_bootshorse__1798373400__fb_story",
@@ -1497,9 +1509,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-27_09h10_manta_proflexslim_bootshorse/01_manta_proflexslim_bootshorse_43eb96d.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:07:57.995Z"
+      "createdAt": "2026-12-22T13:07:57.995Z",
+      "metaId": "4783902068600058",
+      "metaIds": [
+        "4783902068600058"
+      ],
+      "publishedAt": "2026-12-27T12:10:59.292Z",
+      "lastError": null,
+      "updatedAt": "2026-12-27T12:10:59.292Z"
     },
     {
       "id": "cliente-stories__2026-12-27_12h00_sela_protec_horse__1798383600__ig_story",
