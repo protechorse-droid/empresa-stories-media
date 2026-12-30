@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-30T15:05:46.420Z",
+  "updatedAt": "2026-12-30T15:10:57.574Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -2590,9 +2590,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego/01_mascara_anti_mosquito_boots_horse_com_pelego_5967a53.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:10:18.723Z"
+      "createdAt": "2026-12-22T13:10:18.723Z",
+      "metaId": "17898115704653246",
+      "metaIds": [
+        "17898115704653246"
+      ],
+      "publishedAt": "2026-12-30T15:10:48.817Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T15:10:48.817Z"
     },
     {
       "id": "cliente-stories__2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego__1798643400__fb_story",
@@ -2606,9 +2613,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_12h10_mascara_anti_mosquito_boots_horse_com_pelego/01_mascara_anti_mosquito_boots_horse_com_pelego_5967a53.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:10:18.723Z"
+      "createdAt": "2026-12-22T13:10:18.723Z",
+      "metaId": "1502837675306328",
+      "metaIds": [
+        "1502837675306328"
+      ],
+      "publishedAt": "2026-12-30T15:10:56.073Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T15:10:56.073Z"
     },
     {
       "id": "cliente-stories__2026-12-30_18h00_sela_protec_horse__1798664400__ig_story",
