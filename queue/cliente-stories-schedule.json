@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-30T12:00:48.632Z",
+  "updatedAt": "2026-12-30T12:05:50.137Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -2452,9 +2452,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_09h05_sela_protec_horse/01_sela_protec_horse_66eee34.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:10:00.798Z"
+      "createdAt": "2026-12-22T13:10:00.798Z",
+      "metaId": "18211128700376034",
+      "metaIds": [
+        "18211128700376034"
+      ],
+      "publishedAt": "2026-12-30T12:05:40.157Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T12:05:40.157Z"
     },
     {
       "id": "cliente-stories__2026-12-30_09h05_sela_protec_horse__1798632300__fb_story",
@@ -2468,9 +2475,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-30_09h05_sela_protec_horse/01_sela_protec_horse_66eee34.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:10:00.798Z"
+      "createdAt": "2026-12-22T13:10:00.798Z",
+      "metaId": "1195523219904487",
+      "metaIds": [
+        "1195523219904487"
+      ],
+      "publishedAt": "2026-12-30T12:05:48.636Z",
+      "lastError": null,
+      "updatedAt": "2026-12-30T12:05:48.636Z"
     },
     {
       "id": "cliente-stories__2026-12-30_12h00_manta_proflexslim_bootshorse__1798642800__ig_story",
