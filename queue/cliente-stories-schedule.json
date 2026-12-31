@@ -1,6 +1,6 @@
 {
   "clientId": "cliente-stories",
-  "updatedAt": "2026-12-31T15:00:47.614Z",
+  "updatedAt": "2026-12-31T15:05:41.638Z",
   "items": [
     {
       "id": "cliente-stories__2026-12-22_09h_teeste__1797881280__ig_story",
@@ -2912,9 +2912,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-31_12h05_sela_protec_horse/01_sela_protec_horse_84089b9.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:11:00.498Z"
+      "createdAt": "2026-12-22T13:11:00.498Z",
+      "metaId": "18450855553180529",
+      "metaIds": [
+        "18450855553180529"
+      ],
+      "publishedAt": "2026-12-31T15:05:33.069Z",
+      "lastError": null,
+      "updatedAt": "2026-12-31T15:05:33.070Z"
     },
     {
       "id": "cliente-stories__2026-12-31_12h05_sela_protec_horse__1798729500__fb_story",
@@ -2928,9 +2935,16 @@
       "imageUrls": [
         "https://raw.githubusercontent.com/protechorse-droid/empresa-stories-media/main/media/cliente-stories/lote_28_dias_01/2026-12-31_12h05_sela_protec_horse/01_sela_protec_horse_84089b9.jpg"
       ],
-      "status": "pending",
+      "status": "published",
       "attempts": 0,
-      "createdAt": "2026-12-22T13:11:00.498Z"
+      "createdAt": "2026-12-22T13:11:00.498Z",
+      "metaId": "1148612857996963",
+      "metaIds": [
+        "1148612857996963"
+      ],
+      "publishedAt": "2026-12-31T15:05:40.136Z",
+      "lastError": null,
+      "updatedAt": "2026-12-31T15:05:40.136Z"
     },
     {
       "id": "cliente-stories__2026-12-31_18h00_ligas_descanso_protec_horse__1798750800__ig_story",
